@@ -684,6 +684,16 @@ html, body { width:100%; height:100%; margin:0; overflow:hidden; }
   #slide-program.booking-open #booking-info{animation:none !important}
 }
 
+
+/* 30/11 — prenotazioni 35px più in basso su entrambi i formati.
+   Nessuna modifica alle dimensioni dei testi o alla pulsazione. */
+#stage:not(.portrait) #slide-program .program-booking{
+  top:837px; /* prima 802px, margine ampio rispetto al bordo 1080px */
+}
+#stage.portrait #slide-program .program-booking{
+  top:1745px; /* prima 1710px, margine 75px rispetto al bordo 1920px */
+}
+
 </style>
 </head>
 <body>
