@@ -725,6 +725,17 @@ html, body { width:100%; height:100%; margin:0; overflow:hidden; }
 #stage:not(.portrait) #slide-program .program-row{
   grid-template-columns:121px 69px minmax(0,1fr) 218px !important;
 }
+
+/* 07/12 — canale 777: nuovo allineamento della tabella, SOLO 16:9.
+   Il bordo destro rimane a x=1783 (margine sicuro per TV con overscan).
+   Orari e nomi avanzano 35px a sinistra; le location rimangono ferme. */
+#stage:not(.portrait) #slide-program .program-table{
+  left:703px !important;
+  width:1080px !important;
+}
+/* Descrizione in tre righe, con interruzione editoriale prima di "un viaggio".
+   Il layout 9:16 continua ad andare a capo automaticamente come prima. */
+#stage.portrait #slide-program .landscape-copy-break{display:none}
 </style>
 </head>
 <body>
@@ -740,7 +751,7 @@ html, body { width:100%; height:100%; margin:0; overflow:hidden; }
     <div class="program-left">
       <div class="marketing-slogan">ALZA LA TEMPERATURA.<br>ABBASSA LO<br>STRESS.</div>
       <div class="program-heading">UN RITUALE DI<br>RIGENERAZIONE<br>PROFONDA</div>
-      <div class="program-subheading">Scopri l’esperienza Aufguss, un viaggio tra vapore e aromi essenziali che rigenerano i sensi.</div>
+      <div class="program-subheading">Scopri l’esperienza Aufguss,<br class="landscape-copy-break"> un viaggio tra vapore e aromi essenziali che rigenerano i sensi.</div>
     </div>
     <div class="program-separator"></div>
     <div class="program-date">
