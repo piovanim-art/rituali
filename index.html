@@ -712,6 +712,19 @@ html, body { width:100%; height:100%; margin:0; overflow:hidden; }
   font-weight:700 !important;
   white-space:nowrap;
 }
+
+/* 07/12 — Margini di sicurezza per il canale 777 sui TV meno recenti.
+   Il segnale HDMI->DTT e' comune a tutte le TV: alcune possono nascondere
+   una parte dei pixel periferici. Rientriamo con la tabella nella zona sicura,
+   mantenendo font, contenuti, evidenziazione e logica invariati.
+   SOLO 16:9: il layout 9:16 non viene toccato. */
+#stage:not(.portrait) #slide-program .program-table{
+  left:738px !important;   /* precedente 758px: piu' equilibrio tra le colonne */
+  width:1045px !important; /* bordo destro a 1783/1920: margine 137px anziche' 30px */
+}
+#stage:not(.portrait) #slide-program .program-row{
+  grid-template-columns:121px 69px minmax(0,1fr) 218px !important;
+}
 </style>
 </head>
 <body>
